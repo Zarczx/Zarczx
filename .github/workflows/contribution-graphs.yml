@@ -30,7 +30,10 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?color_snake=#f4f4f5&color_dots=#111113,#34343a,#8a8a92,#a0a0a8,#f4f4f5&color_dot_border=#232327
 
       - name: Draw contribution-velocity graph
-        run: python3 .github/scripts/activity_graph.py "${{ github.repository_owner }}" dist
+        # snk's container leaves dist/ owned by root
+        run: |
+          sudo chown -R "$(id -u)" dist
+          python3 .github/scripts/activity_graph.py "${{ github.repository_owner }}" dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
