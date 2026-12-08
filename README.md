@@ -74,9 +74,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zarczx/Zarczx/output/activity-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zarczx/Zarczx/output/activity-graph-light.svg" />
-  <img src="https://raw.githubusercontent.com/Zarczx/Zarczx/output/activity-graph-dark.svg" width="100%" alt="Kel's contribution velocity over the last 31 days" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zarczx/Zarczx/output/activity-graph-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zarczx/Zarczx/output/activity-graph-light.svg?v=2" />
+  <img src="https://raw.githubusercontent.com/Zarczx/Zarczx/output/activity-graph-dark.svg?v=2" width="100%" alt="Kel's contribution velocity over the last 31 days" />
 </picture>
 
 </div>
