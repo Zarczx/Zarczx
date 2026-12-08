@@ -324,12 +324,12 @@ def hero(t, theme):
 
 def profile_pill(t, theme):
     """Small avatar + domain link pill."""
-    label = "ZARCZ.VERCEL.APP ↗"
+    label = "ARCENAL.CLOUD ↗"
     size = 11
     h = 40
     w = int(8 + 26 + 12 + 1 + 14 + measure(label, "mono-med", size, 1.6) + 18)
     with Width(w):
-        s = Svg(h, "Visit zarcz.vercel.app — Kel Arcenal's portfolio")
+        s = Svg(h, "Visit arcenal.cloud — Kel Arcenal's portfolio")
         s.add(f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="{h/2-.5}" fill="{t["card"]}" stroke="{t["g300"]}"/>')
         b64 = base64.b64encode(Path(AVATAR).read_bytes()).decode()
         s.defs.append('<clipPath id="av"><circle cx="21" cy="20" r="13"/></clipPath>'
@@ -545,13 +545,13 @@ def header_card(name, num, label, right, sub, theme, t):
 
 def connect_portfolio(t, theme):
     H = 120
-    s = Svg(H, "Visit Kel's full portfolio at zarcz.vercel.app")
+    s = Svg(H, "Visit Kel's full portfolio at arcenal.cloud")
     card(s, t, 0, 0, W, H, fill=t["card"], inset=True)
     halftone(s, t, "cp", 1, 1, W - 2, H - 2, cell=6, cx=1.0, cy=0.5, r=0.45)
     s.rise()
     s.text(32, 46, "portfolio", "mono", 10, t["g400"], tracking=1, upper=True)
-    s.text(30, 88, "zarcz.vercel.app", "pixel", 34, t["ink"])
-    ax = 30 + measure("zarcz.vercel.app ", "pixel", 34)
+    s.text(30, 88, "arcenal.cloud", "pixel", 34, t["ink"])
+    ax = 30 + measure("arcenal.cloud ", "pixel", 34)
     s.add(f'<g class="nudge">')
     s.text(ax, 88, "↗", "pixel", 34, t["ink"])
     s.add("</g>")
@@ -594,7 +594,7 @@ def footer(t, theme):
     s.text(W / 2, 64, "Kel Arcenal", "pixel", 30, t["ink"], anchor="middle")
     s.text(W / 2, 94, "thanks for scrolling — let's build something", "mono", 11, t["g500"],
            anchor="middle", tracking=1, upper=True)
-    s.text(W / 2, 120, "zarcz.vercel.app ↗  ·  cebu city, ph  ·  © 2026", "mono", 10, t["g400"],
+    s.text(W / 2, 120, "arcenal.cloud ↗  ·  cebu city, ph  ·  © 2026", "mono", 10, t["g400"],
            anchor="middle", tracking=1, upper=True)
     s.end()
     write("footer", theme, s)
